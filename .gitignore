@@ -1,0 +1,39 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+.cursor/
+*.swp
+*.tmp
+
+# Laravel app secrets & dependencies
+findagovtjob/.env
+findagovtjob/.env.backup
+findagovtjob/.env.production
+findagovtjob/vendor/
+findagovtjob/node_modules/
+findagovtjob/auth.json
+findagovtjob/.phpunit.result.cache
+findagovtjob/.phpunit.cache
+findagovtjob/storage/*.key
+findagovtjob/storage/pail
+findagovtjob/storage/logs/*.log
+findagovtjob/public/hot
+findagovtjob/public/storage
+findagovtjob/public/build
+
+# Generated / cache
+findagovtjob/bootstrap/cache/*.php
+!findagovtjob/bootstrap/cache/.gitignore
+findagovtjob/storage/framework/cache/data/*
+!findagovtjob/storage/framework/cache/data/.gitignore
+findagovtjob/storage/framework/sessions/*
+!findagovtjob/storage/framework/sessions/.gitignore
+findagovtjob/storage/framework/views/*
+!findagovtjob/storage/framework/views/.gitignore
+
+# Local helper scripts (optional keep — ignored if noisy)
+__pycache__/
+*.pyc

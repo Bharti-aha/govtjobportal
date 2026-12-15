@@ -1,0 +1,16 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="970" height="120" viewBox="0 0 970 120">
+  <defs>
+    <linearGradient id="g4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="45%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#db2777"/>
+    </linearGradient>
+  </defs>
+  <rect width="970" height="120" rx="12" fill="url(#g4)"/>
+  <circle cx="900" cy="20" r="60" fill="#fbbf24" opacity=".25"/>
+  <circle cx="80" cy="110" r="50" fill="#22d3ee" opacity=".2"/>
+  <text x="40" y="52" fill="#fff" font-family="Arial,sans-serif" font-size="28" font-weight="800">Crack Your Next Govt Exam Faster</text>
+  <text x="40" y="84" fill="#e9d5ff" font-family="Arial,sans-serif" font-size="15">Mock tests · Current affairs · Previous papers — colourful deals inside</text>
+  <rect x="760" y="38" width="170" height="44" rx="10" fill="#fbbf24"/>
+  <text x="845" y="66" text-anchor="middle" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="800">Explore Offers</text>
+</svg>
