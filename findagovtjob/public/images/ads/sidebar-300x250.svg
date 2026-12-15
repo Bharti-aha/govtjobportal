@@ -1,0 +1,16 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="300" height="250" viewBox="0 0 300 250">
+  <defs>
+    <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ea580c"/>
+      <stop offset="100%" stop-color="#db2777"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="250" rx="12" fill="url(#g2)"/>
+  <circle cx="250" cy="40" r="50" fill="#fde047" opacity=".3"/>
+  <text x="24" y="48" fill="#fff" font-family="Arial,sans-serif" font-size="13" font-weight="700">SPECIAL OFFER</text>
+  <text x="24" y="95" fill="#fff" font-family="Arial,sans-serif" font-size="28" font-weight="800">Upto 60% OFF</text>
+  <text x="24" y="125" fill="#ffe4e6" font-family="Arial,sans-serif" font-size="14">Exam prep books &amp; test series</text>
+  <rect x="24" y="160" width="160" height="42" rx="10" fill="#fff"/>
+  <text x="104" y="187" text-anchor="middle" fill="#be123c" font-family="Arial,sans-serif" font-size="15" font-weight="800">Grab Deal</text>
+  <text x="24" y="230" fill="#fecdd3" font-family="Arial,sans-serif" font-size="11">Sponsored · FindAGovtJob Ads</text>
+</svg>

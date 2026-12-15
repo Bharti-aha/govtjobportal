@@ -1,0 +1,18 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600">
+  <defs>
+    <linearGradient id="g5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="600" rx="14" fill="url(#g5)"/>
+  <circle cx="240" cy="80" r="70" fill="#fde047" opacity=".25"/>
+  <text x="24" y="70" fill="#fde68a" font-family="Arial,sans-serif" font-size="14" font-weight="700">ADVERTISEMENT</text>
+  <text x="24" y="150" fill="#fff" font-family="Arial,sans-serif" font-size="32" font-weight="800">Bank PO</text>
+  <text x="24" y="190" fill="#fff" font-family="Arial,sans-serif" font-size="32" font-weight="800">Crash Course</text>
+  <text x="24" y="240" fill="#fce7f3" font-family="Arial,sans-serif" font-size="15">Live classes · Doubt sessions</text>
+  <text x="24" y="265" fill="#fce7f3" font-family="Arial,sans-serif" font-size="15">Full length mocks included</text>
+  <rect x="24" y="320" width="200" height="48" rx="12" fill="#fbbf24"/>
+  <text x="124" y="350" text-anchor="middle" fill="#831843" font-family="Arial,sans-serif" font-size="16" font-weight="800">Enroll Today</text>
+  <text x="24" y="560" fill="#fbcfe8" font-family="Arial,sans-serif" font-size="12">Sponsored placement · FindAGovtJob</text>
+</svg>
