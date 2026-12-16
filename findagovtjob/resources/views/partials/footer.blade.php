@@ -26,16 +26,16 @@
       @endif
     </div>
     <div>
-      <h4>Quick Links</h4>
-      <a href="{{ route('jobs.index') }}">Latest Jobs</a>
-      <a href="{{ route('results.index') }}">Results</a>
-      <a href="{{ route('admit-card.index') }}">Admit Cards</a>
-      <a href="{{ route('answer-key.index') }}">Answer Keys</a>
+      <h4>{{ __('Quick Links') }}</h4>
+      <a href="{{ route('jobs.index') }}">{{ __('Latest Jobs') }}</a>
+      <a href="{{ route('results.index') }}">{{ __('Results') }}</a>
+      <a href="{{ route('admit-card.index') }}">{{ __('Admit Cards') }}</a>
+      <a href="{{ route('answer-key.index') }}">{{ __('Answer Keys') }}</a>
     </div>
     <div>
-      <h4>Browse</h4>
-      <a href="{{ route('news.index') }}">News &amp; Notices</a>
-      <a href="{{ route('syllabus.index') }}">Syllabus</a>
+      <h4>{{ __('Browse') }}</h4>
+      <a href="{{ route('news.index') }}">{{ __('News & Notices') }}</a>
+      <a href="{{ route('syllabus.index') }}">{{ __('Syllabus') }}</a>
       @php
         $pages = $policyPages ?? collect();
         $companyLinks = [
@@ -57,15 +57,15 @@
             : ($meta['setting'] ? (($settings[$meta['setting']] ?? null) ?: '#') : null);
         @endphp
         @if($href)
-          <a href="{{ $href }}">{{ $label }}</a>
+          <a href="{{ $href }}">{{ __($label) }}</a>
         @endif
       @endforeach
       @if(!empty($settings['show_admin_login']))
-        <a href="{{ url('/admin') }}">Admin Login</a>
+        <a href="{{ url('/admin') }}">{{ __('Admin Login') }}</a>
       @endif
     </div>
     <div>
-      <h4>Policies</h4>
+      <h4>{{ __('Policies') }}</h4>
       @foreach($policies as $label => $meta)
         @php
           $page = $pages->get($meta['slug']);
@@ -74,7 +74,7 @@
             : ($meta['setting'] ? (($settings[$meta['setting']] ?? null) ?: '#') : null);
         @endphp
         @if($href)
-          <a href="{{ $href }}">{{ $label }}</a>
+          <a href="{{ $href }}">{{ __($label) }}</a>
         @endif
       @endforeach
     </div>
