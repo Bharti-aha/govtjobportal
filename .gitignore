@@ -3,7 +3,6 @@
 Thumbs.db
 Desktop.ini
 .idea/
-.vscode/
 .cursor/
 *.swp
 *.tmp
@@ -37,3 +36,5 @@ findagovtjob/storage/framework/views/*
 # Local helper scripts (optional keep — ignored if noisy)
 __pycache__/
 *.pyc
+config.bat
+node_modules
